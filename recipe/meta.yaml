@@ -3,7 +3,7 @@
 
 package:
   name: r-raveio
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cd6a9d26f6890f80d4e939b2aa5b42621ab919b4ff36fdd6839587cd2984df8e
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
